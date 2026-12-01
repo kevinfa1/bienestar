@@ -1,0 +1,8 @@
+{
+  "name": "Pulso Somático",
+  "description": "Piloto de telemetría cognitiva, contador en vivo de tiempo despierto con drenaje de energía basal progresivo, radar somático, regresión OLS e intervenciones con Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
